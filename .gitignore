@@ -1,0 +1,15 @@
+# Only the public documentation and approved screenshots belong in Git.
+*
+!/.gitignore
+!/README.md
+!/README_EN.md
+!/LICENSE.txt
+!/CHANGELOG.md
+!/assets/
+!/assets/logo.png
+!/assets/interface.png
+!/assets/example.png
+!/docs/
+!/docs/Guide.md
+!/docs/Guide_EN.md
+!/docs/NOTICE-Windows.txt
