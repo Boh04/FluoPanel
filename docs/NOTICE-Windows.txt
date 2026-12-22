@@ -1,4 +1,4 @@
-﻿FluoPanel 1.6  |  第三方组件及源码
+﻿FluoPanel 1.7  |  第三方组件及源码
 
 本程序使用 The Qt Company Ltd. 及贡献者开发的 Qt、Qt for Python（PySide6、Shiboken6）6.12.1，按 GNU LGPL v3 动态加载。原始版权和许可声明见各源码包。许可全文见 licenses/LGPL-3.0-only.txt 和 licenses/GPL-3.0-only.txt。下列许可选项中，Qt 相关库采用 LGPL v3。
 

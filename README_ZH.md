@@ -9,13 +9,13 @@
 
 **1.7** · 在左上角 FluoPanel 菜单切换简体中文和英文。[查看英文界面](assets/interface-en.png)。
 
-![FluoPanel 1.6 的排版界面，显示三个模拟视野、通道列表和布局设置](assets/interface.png)
+![FluoPanel 中文排版界面，显示三个模拟视野、通道列表和布局设置](assets/interface.png)
 
 上图使用内置模拟数据。每个视野的第一行依次显示 DAPI、tdTomato、c-Fos 和合并图，第二行放大黄框内的同一区域。组名仅用于演示。
 
 ## 下载与启动
 
-1. 打开本仓库的 **Releases → FluoPanel 1.7 → Assets**，下载 `FluoPanel-1.7-Windows-x64.zip`（约 147 MiB）。GitHub 自动生成的 Source code 压缩包只含本仓库的说明和图片。
+1. 打开 [FluoPanel 1.7 发布页](https://github.com/Boh04/FluoPanel/releases/tag/v1.7)，展开 **Assets**，下载 `FluoPanel-1.7-Windows-x64.zip`（约 147 MiB）。GitHub 自动生成的 Source code 压缩包只含本仓库的说明和图片。
 2. 将整个 ZIP 解压到本地，进入 `FluoPanel` 文件夹，双击 `FluoPanel.exe`。无需安装 Python，请保留同目录下的所有文件。
 3. 点击 **试用示例**，再点击右上角的 **导出**，即可先用模拟图试做一张 PNG。
 

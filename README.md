@@ -17,9 +17,9 @@ Each overview shows DAPI, tdTomato, c-Fos and the merged image. The row below ma
 
 [Get the stable Windows release](https://github.com/Boh04/FluoPanel/releases/latest)
 
-1. Open **Releases → FluoPanel 1.7 → Assets** in this repository. Choose `FluoPanel-1.7-Windows-x64.zip` (about 147 MiB). GitHub’s automatic Source code archives contain the documentation and images only.
+1. Open [FluoPanel 1.7](https://github.com/Boh04/FluoPanel/releases/tag/v1.7) and expand **Assets**. Choose `FluoPanel-1.7-Windows-x64.zip` (about 147 MiB). GitHub’s automatic Source code archives contain the documentation and images only.
 2. Extract the entire ZIP. Open the FluoPanel folder and run `FluoPanel.exe`. Keep all accompanying files in place. Python is included.
-3. Click **试用示例** (demo), then **导出** (export) to try a PNG without loading your own files.
+3. Click **Try Demo**, then **Export** to try a PNG without loading your own files.
 
 This build is unsigned. Check the download source and [verify the SHA-256 checksum](docs/Guide_EN.md#verify-the-download).
 
