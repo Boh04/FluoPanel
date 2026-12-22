@@ -10,3 +10,16 @@ Developed by Boh
 第三方组件按各自许可独立授权。本许可不限制用户修改、替换、重新链接或再分发开源组件，也不限制为调试这些修改对组合程序进行逆向工程。详见 THIRD_PARTY_NOTICES.txt。
 
 软件按现状提供。请保留原始数据，核对通道、标尺和输出结果。在法律允许范围内，权利人不对特定用途的适用性作保证。
+
+FluoPanel 1.7 Free Use License (English translation)
+Developed by Boh
+
+This license applies only to FluoPanel’s proprietary software and original assets. Copyright belongs to the respective rights holders. All rights not expressly granted are reserved.
+
+Individuals and institutions may install and run the software free of charge and make copies for use and backup. This license does not change users’ rights in their input data or exported results. Users are responsible for verifying permission to use images, fonts and other materials.
+
+Without separate permission from the rights holders, you may not sell, sublicense, modify or redistribute FluoPanel’s proprietary software or remove rights notices. Exceptions under applicable law and rights granted by third-party licenses remain in effect. This license grants no right to obtain the source code of FluoPanel’s proprietary software.
+
+Third-party components are licensed independently under their respective licenses. This license does not restrict users from modifying, replacing, relinking or redistributing open-source components, or from reverse engineering the combined program to debug those modifications. See THIRD_PARTY_NOTICES.txt for details.
+
+The software is provided as is. Keep the original data and verify the channels, scale bars and output. To the extent permitted by law, the rights holders make no warranty of fitness for a particular purpose.
