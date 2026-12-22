@@ -2,11 +2,11 @@
 
 [Home](../README.md) · [中文详细指南](Guide.md)
 
-## Language in the 1.7 preview
+## Language in 1.7
 
 Open **FluoPanel → English** in the upper left. To switch back, choose **FluoPanel → 简体中文**. On first launch, Chinese system locales default to Simplified Chinese. Other locales default to English. FluoPanel remembers your choice and keeps your figure, field names and channel labels intact. Native file dialogs may follow the operating system language.
 
-Each platform has one bilingual package. The Apple Silicon preview requires macOS 26 or later. It is unsigned, has not been notarized or tested on Mac hardware, and may be blocked by macOS. Use Command in place of Ctrl on Mac.
+The Windows package includes both languages. The Apple Silicon preview requires macOS 26 or later. It is unsigned, has not been notarized or tested on Mac hardware, and may be blocked by macOS. Use Command in place of Ctrl on Mac.
 
 | Action | English (1.7) | 中文 |
 | --- | --- | --- |
@@ -23,7 +23,7 @@ Each platform has one bilingual package. The Apple Silicon preview requires macO
 Download the Windows ZIP and `SHA256SUMS.txt` from the same release. In PowerShell, open the download folder and run
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\FluoPanel-1.6-Windows-x64.zip
+Get-FileHash -Algorithm SHA256 .\FluoPanel-1.7-Windows-x64.zip
 ```
 
 Compare all 64 hash characters, ignoring case. If they differ, stop and check the source and version. A matching checksum confirms file consistency. This build has no digital signature.

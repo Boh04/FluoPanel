@@ -2,18 +2,18 @@
 
 [返回主页](../README_ZH.md) · [English](Guide_EN.md)
 
-## 1.7 预览版的语言设置
+## 1.7的语言设置
 
 首次启动时，中文系统使用简体中文，其他系统使用英文。点击左上角 **FluoPanel → English** 可切换到英文，再选 **FluoPanel → 简体中文** 即可切回。程序会记住选择。切换时保留当前排版、组名和通道名。系统文件选择窗口可能沿用系统语言。
 
-Windows x64 和 Apple Silicon（macOS 26 及以上）各自使用一个双语包。Mac 预览包未经签名和公证，尚未在真机验证，系统可能阻止启动。Mac 上将下文的 Ctrl 换成 ⌘。跨电脑移动草稿时需要留意原图的绝对路径。
+Windows x64 版包含两种语言。Mac 预览包未经签名和公证，尚未在真机验证，系统可能阻止启动。Mac 上将下文的 Ctrl 换成 ⌘。跨电脑移动草稿时需要留意原图的绝对路径。
 
 ## 下载校验
 
 从同一版本的 Releases 下载 Windows ZIP 和 `SHA256SUMS.txt`。在下载目录打开 PowerShell，运行以下命令。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\FluoPanel-1.6-Windows-x64.zip
+Get-FileHash -Algorithm SHA256 .\FluoPanel-1.7-Windows-x64.zip
 ```
 
 将 Hash 一列与校验文件中的 64 位字符逐位比较，忽略大小写。若不一致，请停止运行并重新核对下载来源和版本。校验值用于检查文件是否一致，无法替代数字签名。

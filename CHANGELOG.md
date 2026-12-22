@@ -2,7 +2,7 @@
 
 [English](README.md) · [中文主页](README_ZH.md)
 
-## 1.7 preview · 预览
+## 1.7 · Windows x64
 
 - Switch between English and Simplified Chinese without closing the figure. FluoPanel remembers the language for the next session.
 - 通过左上角 FluoPanel 菜单切换语言，保留未保存的排版、ROI、通道设置与自定义名称。

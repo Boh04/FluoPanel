@@ -3,11 +3,11 @@
 <h1 align="center">FluoPanel</h1>
 
 <p align="center">把多通道荧光图像排成一张带标尺和局部放大图的科研插图</p>
-<p align="center">Windows x64 · 1.6 · 中文界面 · 免费使用 · Developed by Boh</p>
+<p align="center">Windows x64 · 1.7 · 简体中文 / English · 免费使用 · Developed by Boh</p>
 
 [English](README.md) · [下载与启动](#下载与启动) · [使用指南](docs/Guide.md) · [示例大图](assets/example.png) · [版本记录](CHANGELOG.md)
 
-**1.7 预览** · 在左上角 FluoPanel 菜单切换简体中文和英文。[查看英文界面](assets/interface-en.png)。[当前公开下载](https://github.com/Boh04/FluoPanel/releases)仍为 1.6 中文版。
+**1.7** · 在左上角 FluoPanel 菜单切换简体中文和英文。[查看英文界面](assets/interface-en.png)。
 
 ![FluoPanel 1.6 的排版界面，显示三个模拟视野、通道列表和布局设置](assets/interface.png)
 
@@ -15,7 +15,7 @@
 
 ## 下载与启动
 
-1. 打开本仓库的 **Releases → FluoPanel 1.6 → Assets**，下载 `FluoPanel-1.6-Windows-x64.zip`（约 148 MiB）。GitHub 自动生成的 Source code 压缩包只含本仓库的说明和图片。
+1. 打开本仓库的 **Releases → FluoPanel 1.7 → Assets**，下载 `FluoPanel-1.7-Windows-x64.zip`（约 147 MiB）。GitHub 自动生成的 Source code 压缩包只含本仓库的说明和图片。
 2. 将整个 ZIP 解压到本地，进入 `FluoPanel` 文件夹，双击 `FluoPanel.exe`。无需安装 Python，请保留同目录下的所有文件。
 3. 点击 **试用示例**，再点击右上角的 **导出**，即可先用模拟图试做一张 PNG。
 

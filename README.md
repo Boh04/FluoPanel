@@ -3,11 +3,11 @@
 <h1 align="center">FluoPanel</h1>
 
 <p align="center">From fluorescence images to publication-ready figures.</p>
-<p align="center">Stable 1.6 · Windows x64 · Chinese interface · Free to use · Developed by Boh</p>
+<p align="center">Stable 1.7 · Windows x64 · English / 简体中文 · Free to use · Developed by Boh</p>
 
 [简体中文](README_ZH.md) · [Download](#download) · [Quick guide](docs/Guide_EN.md) · [Full-size example](assets/example.png) · [Release history](CHANGELOG.md)
 
-**1.7 preview** · Switch between English and Simplified Chinese from the FluoPanel menu. The screenshot below shows the English interface with simulated data. The [current public download](https://github.com/Boh04/FluoPanel/releases) is 1.6 and uses Chinese only.
+**1.7** · Switch between English and Simplified Chinese from the FluoPanel menu. The screenshot below shows the English interface with simulated data.
 
 ![FluoPanel showing three simulated fields with channel controls and layout settings](assets/interface-en.png)
 
@@ -17,7 +17,7 @@ Each overview shows DAPI, tdTomato, c-Fos and the merged image. The row below ma
 
 [Get the stable Windows release](https://github.com/Boh04/FluoPanel/releases/latest)
 
-1. Open **Releases → FluoPanel 1.6 → Assets** in this repository. Choose `FluoPanel-1.6-Windows-x64.zip` (about 148 MiB). GitHub’s automatic Source code archives contain the documentation and images only.
+1. Open **Releases → FluoPanel 1.7 → Assets** in this repository. Choose `FluoPanel-1.7-Windows-x64.zip` (about 147 MiB). GitHub’s automatic Source code archives contain the documentation and images only.
 2. Extract the entire ZIP. Open the FluoPanel folder and run `FluoPanel.exe`. Keep all accompanying files in place. Python is included.
 3. Click **试用示例** (demo), then **导出** (export) to try a PNG without loading your own files.
 
