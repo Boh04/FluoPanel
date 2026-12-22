@@ -1,5 +1,6 @@
 <p align="center"><img src="assets/logo.png" width="72" alt="FluoPanel"></p>
 <h1 align="center">FluoPanel</h1>
+<p align="center"><a href="https://github.com/Boh04/FluoPanel/releases/tag/v1.7"><img src="https://img.shields.io/github/downloads/Boh04/FluoPanel/v1.7/FluoPanel-1.7-Windows-x64.zip?style=flat-square&amp;label=v1.7%20downloads&amp;color=166da5" alt="1.7 便携版下载次数"></a></p>
 <p align="center">将多通道荧光图像排成带标尺和局部放大图的组图，导出后仍可在 PowerPoint 中逐项编辑。</p>
 <h3 align="center"><a href="https://github.com/Boh04/FluoPanel/releases/download/v1.7/FluoPanel-1.7-Windows-x64.zip">下载 FluoPanel 1.7 便携版 · Windows x64 · ZIP · 147 MB</a></h3>
 <p align="center">免费使用 · 完整解压后运行 <code>FluoPanel.exe</code> · 无需安装 Python</p>

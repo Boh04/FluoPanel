@@ -1,5 +1,6 @@
 <p align="center"><img src="assets/logo.png" width="72" alt="FluoPanel"></p>
 <h1 align="center">FluoPanel</h1>
+<p align="center"><a href="https://github.com/Boh04/FluoPanel/releases/tag/v1.7"><img src="https://img.shields.io/github/downloads/Boh04/FluoPanel/v1.7/FluoPanel-1.7-Windows-x64.zip?style=flat-square&amp;label=v1.7%20downloads&amp;color=166da5" alt="v1.7 portable ZIP downloads"></a></p>
 <p align="center">Arrange fluorescence channels, matched close-ups and scale bars in one figure you can edit in PowerPoint.</p>
 <h3 align="center"><a href="https://github.com/Boh04/FluoPanel/releases/download/v1.7/FluoPanel-1.7-Windows-x64.zip">Download FluoPanel 1.7 Portable · Windows x64 · ZIP · 147 MB</a></h3>
 <p align="center">Free to use · Extract the entire ZIP and run <code>FluoPanel.exe</code> · Python included</p>
