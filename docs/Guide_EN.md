@@ -1,6 +1,22 @@
-# FluoPanel 1.6 quick guide
+# FluoPanel quick guide
 
-[Home](../README_EN.md) · [中文详细指南](Guide.md)
+[Home](../README.md) · [中文详细指南](Guide.md)
+
+## Language in the 1.7 preview
+
+Open **FluoPanel → English** in the upper left. To switch back, choose **FluoPanel → 简体中文**. On first launch, Chinese system locales default to Simplified Chinese. Other locales default to English. FluoPanel remembers your choice and keeps your figure, field names and channel labels intact. Native file dialogs may follow the operating system language.
+
+Each platform has one bilingual package. The Apple Silicon preview requires macOS 26 or later. It is unsigned, has not been notarized or tested on Mac hardware, and may be blocked by macOS. Use Command in place of Ctrl on Mac.
+
+| Action | English (1.7) | 中文 |
+| --- | --- | --- |
+| Load simulated data | Try Demo | 试用示例 |
+| Import files | Select Images | 选择图片 |
+| Append to the figure | Add Fields | 添加多行 |
+| Draw an inset | Draw ROI | 框选 ROI |
+| Verify calibration | Scale Bar | 标尺 |
+| Save work | Save Draft | 保存草稿 |
+| Create files | Export | 导出 |
 
 ## Verify the download
 

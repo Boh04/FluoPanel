@@ -2,38 +2,38 @@
 
 <h1 align="center">FluoPanel</h1>
 
-<p align="center">把多通道荧光图像排成一张带标尺和局部放大图的科研插图</p>
-<p align="center">Windows x64 · 1.6 · 中文界面 · 免费使用 · Developed by Boh</p>
+<p align="center">From fluorescence images to publication-ready figures.</p>
+<p align="center">Stable 1.6 · Windows x64 · Chinese interface · Free to use · Developed by Boh</p>
 
-[English](README_EN.md) · [下载与启动](#下载与启动) · [使用指南](docs/Guide.md) · [示例大图](assets/example.png) · [版本记录](CHANGELOG.md)
+[简体中文](README_ZH.md) · [Download](#download) · [Quick guide](docs/Guide_EN.md) · [Full-size example](assets/example.png) · [Release history](CHANGELOG.md)
 
-![FluoPanel 1.6 的排版界面，显示三个模拟视野、通道列表和布局设置](assets/interface.png)
+**1.7 preview** · Switch between English and Simplified Chinese from the FluoPanel menu. The screenshot below shows the English interface with simulated data. The [current public download](https://github.com/Boh04/FluoPanel/releases) is 1.6 and uses Chinese only.
 
-上图使用内置模拟数据。每个视野的第一行依次显示 DAPI、tdTomato、c-Fos 和合并图，第二行放大黄框内的同一区域。组名仅用于演示。
+![FluoPanel showing three simulated fields with channel controls and layout settings](assets/interface-en.png)
 
-## 下载与启动
+Each overview shows DAPI, tdTomato, c-Fos and the merged image. The row below magnifies the same yellow box across all four panels. All images and group names are illustrative.
 
-1. 打开本仓库的 **Releases → FluoPanel 1.6 → Assets**，下载 `FluoPanel-1.6-Windows-x64.zip`（约 148 MiB）。GitHub 自动生成的 Source code 压缩包只含本仓库的说明和图片。
-2. 将整个 ZIP 解压到本地，进入 `FluoPanel` 文件夹，双击 `FluoPanel.exe`。无需安装 Python，请保留同目录下的所有文件。
-3. 点击 **试用示例**，再点击右上角的 **导出**，即可先用模拟图试做一张 PNG。
+## Download
 
-此版本未进行数字签名。请核对下载来源，按[校验说明](docs/Guide.md#下载校验)检查 SHA-256。
+[Get the stable Windows release](https://github.com/Boh04/FluoPanel/releases/latest)
 
-## 从导入到出图
+1. Open **Releases → FluoPanel 1.6 → Assets** in this repository. Choose `FluoPanel-1.6-Windows-x64.zip` (about 148 MiB). GitHub’s automatic Source code archives contain the documentation and images only.
+2. Extract the entire ZIP. Open the FluoPanel folder and run `FluoPanel.exe`. Keep all accompanying files in place. Python is included.
+3. Click **试用示例** (demo), then **导出** (export) to try a PNG without loading your own files.
 
-| 任务 | 操作 |
-| --- | --- |
-| 同时排多个视野 | 用文件名末尾的通道名分组，或从 Leica LIF 中选择视野和时间点。 |
-| 比较不同通道 | 切换灰度、原色或伪彩，调整显示范围，检查合并图。 |
-| 展示局部细节 | 在 Merge 图框选 ROI，各通道显示对应区域。全景和局部图可分别设置标尺。 |
-| 继续编辑 | 保存 `.merge` 草稿，或导出 PPTX，在 PowerPoint 中单独调整文字、图片、选框和标尺。 |
+This build is unsigned. Check the download source and [verify the SHA-256 checksum](docs/Guide_EN.md#verify-the-download).
 
-支持 TIFF、PNG、JPEG 和 Leica LIF。CZI、ND2 仅提供试验性的单场景读取。可导出 PNG、TIFF、SVG、PDF 和 PPTX。联动 Illustrator 需另行安装该软件。
+## Building a figure
 
-**定量分析请使用原图。** 导出的 PNG 和 TIFF 每个颜色分量为 8 位。请核对通道顺序、像素尺寸与标尺。草稿和导出目录中的辅助文件可能含本机路径，分享前请检查。
+- Group single-channel files by name or choose fields and a time point from a Leica LIF file.
+- Compare grayscale, original color and pseudocolor panels alongside a merge.
+- Select an area on the merge to show corresponding details across channels. Set separate scale bars for overviews and close-ups.
+- Save a `.merge` draft or export PNG, TIFF, SVG, PDF or PPTX. PowerPoint keeps labels, images, boxes and scale bars as separate objects. Illustrator integration requires a separate installation.
 
-## 许可与反馈
+Inputs include TIFF, PNG, JPEG and Leica LIF. Single-scene CZI and ND2 support is experimental. Check channel order and calibration before export. PNG and TIFF outputs use 8 bits per component. Use the original data for quantification.
 
-FluoPanel 是免费闭源软件。个人与机构均可免费使用。请分享本仓库链接，未经授权请勿转载安装包、修改或销售主程序。详见[免费使用许可](LICENSE.txt)和[第三方声明](docs/NOTICE-Windows.txt)。随包提供的第三方源码按各自许可授权。
+## License and feedback
 
-遇到问题可在 Issues 提交 Windows 版本、软件版本、文件格式、复现步骤和错误提示。请优先使用模拟数据，去除截图中的个人信息和未公开的实验内容。
+Individuals and institutions may use FluoPanel free of charge. The application is closed source. Please link to this repository. Modification, resale and redistribution of the proprietary application require permission, subject to applicable law and third-party rights. See the [original license in Chinese](LICENSE.txt) and [third-party notices](docs/NOTICE-Windows.txt).
+
+For bug reports, include the Windows and FluoPanel versions, input format, steps and error message in Issues. Use synthetic examples and remove private paths or unpublished data before sharing.
