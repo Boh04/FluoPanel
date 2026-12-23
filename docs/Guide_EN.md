@@ -6,7 +6,7 @@
 
 Open **FluoPanel → English** in the upper left. To switch back, choose **FluoPanel → 简体中文**. On first launch, Chinese system locales default to Simplified Chinese. Other locales default to English. FluoPanel remembers your choice and keeps your figure, field names and channel labels intact. Native file dialogs may follow the operating system language.
 
-The Windows x64 package includes both languages.
+Both the Windows portable build and the Mac preview include both languages.
 
 | Action | English (1.8) | 中文 |
 | --- | --- | --- |
@@ -34,9 +34,23 @@ Requires Apple Silicon and macOS 26 or later. Download the Mac ZIP and `SHA256SU
 
 Extract the ZIP, move `FluoPanel.app` to Applications and open it. This build is unsigned and unnotarized. macOS may block launch. Windows drafts store absolute paths, so reimport the original images when moving to Mac.
 
+## Shortcuts and Illustrator files
+
+| Action | Windows | Mac |
+| --- | --- | --- |
+| Add fields in the editor | Ctrl+I | ⌘I |
+| Open a draft | Ctrl+O | ⌘O |
+| Save a draft | Ctrl+S | ⌘S |
+| Show or hide the sidebar | Ctrl+B | ⌘B |
+
+If Illustrator does not open automatically, choose **File → Scripts → Other Script** in Illustrator. Open `Layout.jsx` in the folder for your export, then save the document under a new name.
+
+- Windows — enter `%LOCALAPPDATA%\FluoPanel` in the File Explorer address bar.
+- Mac — press ⇧⌘G in Finder and enter `~/Library/Application Support/FluoPanel/`.
+
 ## Try the demo
 
-Extract the entire archive and run `FluoPanel.exe`. Click **Try Demo** to open the demo. The left panel lists fields and channels. The right panel controls layout, colors and scale bars. Click **Export** to export to a folder.
+On Windows, extract the full ZIP and run `FluoPanel.exe`. On Mac, open `FluoPanel.app`. Click **Try Demo** on the home screen. The left panel lists fields and channels. The right panel controls layout, colors and scale bars. Click **Export** to export to a folder.
 
 ![Simulated fields and matching close-ups exported from FluoPanel](../assets/example.png)
 
@@ -47,7 +61,7 @@ All fields and group names are synthetic. The overview bars represent 20 µm and
 1. Use registered channels. For separate channel files, match pixel dimensions, pixel spacing and Z depth across fields, and bit depth within each channel.
 2. Select all files together. The last underscore separates the field and channel names. For example, `Mouse01_CA1_DAPI.tif` and `Mouse01_CA1_GFP.tif` form one row. Add the equivalent Mouse02 files for a second row.
 3. If TIFF axes are missing, specify channels or Z planes according to the acquisition record. Z starts at 1. Use 0 for a maximum intensity projection per channel. RGB images keep their original colors by default.
-4. Use **Add Fields** (Ctrl+I) in the editor to append rows. Importing from the home screen starts a new layout.
+4. Use **Add Fields** (Ctrl+I / ⌘I) in the editor to append rows. Importing from the home screen starts a new layout.
 5. Check channel order, colors and display limits. Additive merging can clip bright areas. Confirm µm/px for the current image under **Scale Bar**. The scale calculation assumes square pixels.
 6. Choose the ROI tool below the canvas and drag on the overview merge. Select a layout with close-ups. Adjust overview and detail scale bars separately.
 
@@ -66,7 +80,7 @@ An 11-plane VSI stack was tested for plane selection and maximum intensity proje
 
 ## Save and share
 
-Ctrl+S saves a `.merge` draft. Ctrl+O reopens it. FluoPanel 1.8 can reopen 1.6 drafts with Leica LIF field and time point selections. Keep the original files at the same absolute paths. Legacy `.fluo` drafts are unsupported.
+Ctrl+S / ⌘S saves a `.merge` draft. Ctrl+O / ⌘O reopens it. FluoPanel 1.8 can reopen 1.6 drafts with Leica LIF field and time point selections. Keep the original files at the same absolute paths. Legacy `.fluo` drafts are unsupported.
 
 Choose PPTX to edit labels and scale bars separately. If a figure is too large, export one field at a time. If the effective resolution is low, reduce the printed size or use a higher-resolution original. Increasing export DPI cannot recover missing detail.
 

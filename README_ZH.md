@@ -1,9 +1,21 @@
 <p align="center"><img src="assets/logo.png" width="72" alt="FluoPanel"></p>
 <h1 align="center">FluoPanel</h1>
-<p align="center"><a href="https://github.com/Boh04/FluoPanel/releases/tag/v1.8"><img src="https://img.shields.io/github/downloads/Boh04/FluoPanel/v1.8/FluoPanel-1.8-Windows-x64.zip?style=flat-square&amp;label=v1.8%20Windows%20downloads&amp;color=166da5" alt="1.8 便携版下载次数"></a></p>
 <p align="center">将多通道荧光图像排成带标尺和局部放大图的组图，导出后仍可在 PowerPoint 中逐项编辑。</p>
-<h3 align="center"><a href="https://github.com/Boh04/FluoPanel/releases/download/v1.8/FluoPanel-1.8-Windows-x64.zip">下载 FluoPanel 1.8 便携版 · Windows x64 · ZIP · 178 MiB</a></h3>
-<p align="center"><a href="https://github.com/Boh04/FluoPanel/releases/download/v1.8/FluoPanel-1.8-macOS-arm64.zip">下载 Mac 测试版 · Apple Silicon · macOS 26+ · 195 MiB</a></p>
+<table align="center">
+<tr>
+<th align="center"><a href="https://github.com/Boh04/FluoPanel/releases/download/v1.8/FluoPanel-1.8-Windows-x64.zip">下载 Windows 版</a></th>
+<th align="center"><a href="https://github.com/Boh04/FluoPanel/releases/download/v1.8/FluoPanel-1.8-macOS-arm64.zip">下载 Mac 版</a></th>
+</tr>
+<tr>
+<td align="center">1.8 便携版 · 178 MiB<br>Windows x64</td>
+<td align="center">1.8 测试版 · 195 MiB<br>Apple Silicon · macOS 26+</td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/Boh04/FluoPanel/releases/tag/v1.8"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FBoh04%2FFluoPanel%2Freleases%2Fassets%2F925701235&amp;query=%24.download_count&amp;label=Windows+downloads&amp;color=166da5&amp;style=flat-square" alt="Windows 下载次数"></a></td>
+<td align="center"><a href="https://github.com/Boh04/FluoPanel/releases/tag/v1.8"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FBoh04%2FFluoPanel%2Freleases%2Fassets%2F925701232&amp;query=%24.download_count&amp;label=Mac+downloads&amp;color=08776b&amp;style=flat-square" alt="Mac 下载次数"></a></td>
+</tr>
+</table>
+
 <p align="center">
   <a href="README.md">English</a> ·
   <a href="#快速上手">快速上手</a> ·
@@ -46,13 +58,19 @@
 
 ## 快速上手
 
-**Mac 测试版**仅适用于 Apple Silicon 和 macOS 26 或更高版本。程序未经 Apple 开发者签名和公证，系统可能阻止启动。[查看 Mac 使用说明](docs/Guide.md#mac-测试版)。
-
 **Windows x64 便携版**
 
 1. [下载 Windows 便携版](https://github.com/Boh04/FluoPanel/releases/download/v1.8/FluoPanel-1.8-Windows-x64.zip)。本版未签名，请按[下载校验说明](docs/Guide.md#下载校验)核对 SHA-256。GitHub 的 **Source code** 压缩包仅含仓库文档和图片。
 2. 完整解压，进入 `FluoPanel` 文件夹，双击 `FluoPanel.exe`。请保留同目录下的所有文件。
-3. 点击 **试用示例**，再点击 **导出**。选择 PNG 查看成图，或选择 PPTX 在 PowerPoint 中试着移动标尺。
+
+**Mac 测试版**
+
+1. [下载 Mac ZIP](https://github.com/Boh04/FluoPanel/releases/download/v1.8/FluoPanel-1.8-macOS-arm64.zip)，按[Mac 校验说明](docs/Guide.md#mac-测试版)核对 SHA-256。仅适用于 Apple Silicon 和 macOS 26 或更高版本。
+2. 解压后将 `FluoPanel.app` 拖入“应用程序”并打开。测试版未经 Apple 开发者签名和公证，系统可能阻止启动。尚未在 Mac 真机验证。
+
+**首次导出**
+
+点击 **试用示例**，再点击 **导出**。选择 PNG 查看成图，或选择 PPTX 在 PowerPoint 中试着移动标尺。
 
 ## 文件格式
 

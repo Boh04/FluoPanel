@@ -1,9 +1,21 @@
 <p align="center"><img src="assets/logo.png" width="72" alt="FluoPanel"></p>
 <h1 align="center">FluoPanel</h1>
-<p align="center"><a href="https://github.com/Boh04/FluoPanel/releases/tag/v1.8"><img src="https://img.shields.io/github/downloads/Boh04/FluoPanel/v1.8/FluoPanel-1.8-Windows-x64.zip?style=flat-square&amp;label=v1.8%20Windows%20downloads&amp;color=166da5" alt="v1.8 portable ZIP downloads"></a></p>
 <p align="center">Arrange fluorescence channels, matched close-ups and scale bars in one figure you can edit in PowerPoint.</p>
-<h3 align="center"><a href="https://github.com/Boh04/FluoPanel/releases/download/v1.8/FluoPanel-1.8-Windows-x64.zip">Download FluoPanel 1.8 Portable · Windows x64 · ZIP · 178 MiB</a></h3>
-<p align="center"><a href="https://github.com/Boh04/FluoPanel/releases/download/v1.8/FluoPanel-1.8-macOS-arm64.zip">Download Mac preview · Apple Silicon · macOS 26+ · 195 MiB</a></p>
+<table align="center">
+<tr>
+<th align="center"><a href="https://github.com/Boh04/FluoPanel/releases/download/v1.8/FluoPanel-1.8-Windows-x64.zip">Download for Windows</a></th>
+<th align="center"><a href="https://github.com/Boh04/FluoPanel/releases/download/v1.8/FluoPanel-1.8-macOS-arm64.zip">Download for Mac</a></th>
+</tr>
+<tr>
+<td align="center">1.8 Portable · 178 MiB<br>Windows x64</td>
+<td align="center">1.8 Preview · 195 MiB<br>Apple Silicon · macOS 26+</td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/Boh04/FluoPanel/releases/tag/v1.8"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FBoh04%2FFluoPanel%2Freleases%2Fassets%2F925701235&amp;query=%24.download_count&amp;label=Windows+downloads&amp;color=166da5&amp;style=flat-square" alt="Windows downloads"></a></td>
+<td align="center"><a href="https://github.com/Boh04/FluoPanel/releases/tag/v1.8"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FBoh04%2FFluoPanel%2Freleases%2Fassets%2F925701232&amp;query=%24.download_count&amp;label=Mac+downloads&amp;color=08776b&amp;style=flat-square" alt="Mac downloads"></a></td>
+</tr>
+</table>
+
 <p align="center">
   <a href="README_ZH.md">简体中文</a> ·
   <a href="#quick-start">Quick start</a> ·
@@ -46,13 +58,19 @@ Switch between English and Simplified Chinese in the **FluoPanel** menu without 
 
 ## Quick start
 
-**Mac preview** requires Apple Silicon and macOS 26 or later. The app is unsigned and unnotarized. macOS may block launch. [Mac instructions](docs/Guide_EN.md#mac-preview).
-
 **Windows x64 portable**
 
 1. [Download the portable Windows ZIP](https://github.com/Boh04/FluoPanel/releases/download/v1.8/FluoPanel-1.8-Windows-x64.zip). This build is unsigned. [Verify the SHA-256 checksum](docs/Guide_EN.md#verify-the-download). GitHub’s **Source code** archives contain only repository documentation and images.
 2. Extract the entire ZIP. Open the `FluoPanel` folder and run `FluoPanel.exe`. Keep all accompanying files in place.
-3. Click **Try Demo**, then **Export**. Choose PNG to preview the figure or PPTX to try moving a scale bar in PowerPoint.
+
+**Mac preview**
+
+1. [Download the Mac ZIP](https://github.com/Boh04/FluoPanel/releases/download/v1.8/FluoPanel-1.8-macOS-arm64.zip) and [verify its SHA-256 checksum](docs/Guide_EN.md#mac-preview). Requires Apple Silicon and macOS 26 or later.
+2. Extract the ZIP, move `FluoPanel.app` to Applications and open it. This preview is unsigned, unnotarized and untested on Mac hardware. macOS may block launch.
+
+**Your first export**
+
+Click **Try Demo**, then **Export**. Choose PNG to preview the figure or PPTX to try moving a scale bar in PowerPoint.
 
 ## File formats
 
