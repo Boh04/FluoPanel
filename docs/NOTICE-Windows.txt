@@ -1,4 +1,4 @@
-﻿FluoPanel 1.7  |  第三方组件及源码
+FluoPanel 1.8  |  第三方组件及源码
 
 本程序使用 The Qt Company Ltd. 及贡献者开发的 Qt、Qt for Python（PySide6、Shiboken6）6.12.1，按 GNU LGPL v3 动态加载。原始版权和许可声明见各源码包。许可全文见 licenses/LGPL-3.0-only.txt 和 licenses/GPL-3.0-only.txt。下列许可选项中，Qt 相关库采用 LGPL v3。
 
@@ -42,3 +42,5 @@ typing_extensions 4.16.0   PSF-2.0   typing_extensions-4.16.0.dist-info/
 typing-inspection 0.4.5   MIT   typing_inspection-0.4.5.dist-info/
 xlsxwriter 3.3.7   BSD-2-Clause   xlsxwriter-3.3.7.dist-info/
 xsdata 26.12   MIT   xsdata-26.12.dist-info/
+
+SlideIO 2.11.0 (BSD-3-Clause), see MergeStudioApp/slideio-2.11.0.dist-info/licenses/.

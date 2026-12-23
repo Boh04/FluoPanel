@@ -1,4 +1,4 @@
-FluoPanel 1.7 免费使用许可
+FluoPanel 1.8 免费使用许可
 Developed by Boh
 
 本许可仅适用于 FluoPanel 自有程序及原创资源。著作权归各自权利人所有。未明示授予的权利由权利人保留。
@@ -11,7 +11,7 @@ Developed by Boh
 
 软件按现状提供。请保留原始数据，核对通道、标尺和输出结果。在法律允许范围内，权利人不对特定用途的适用性作保证。
 
-FluoPanel 1.7 Free Use License (English translation)
+FluoPanel 1.8 Free Use License (English translation)
 Developed by Boh
 
 This license applies only to FluoPanel’s proprietary software and original assets. Copyright belongs to the respective rights holders. All rights not expressly granted are reserved.

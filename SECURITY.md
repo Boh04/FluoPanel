@@ -7,6 +7,7 @@ release of FluoPanel.
 
 | Version | Platform | Supported |
 | ------- | -------- | --------- |
+| 1.8     | Windows x64 | ✅ Yes |
 | 1.7     | Windows x64 | ✅ Yes |
 | 1.6     | Windows x64 | ✅ Yes |
 | < 1.6   | Windows x64 | ❌ No |

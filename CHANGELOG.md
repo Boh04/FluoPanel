@@ -2,6 +2,16 @@
 
 [English](README.md) · [中文主页](README_ZH.md)
 
+## 1.8 · Windows x64 + macOS preview
+
+- Filter by VSI or ETS in the file picker. When a folder also contains other images, you can import just the VSI slides and their companion data. Windows now handles more paths containing Chinese characters.
+- 文件选择框可单独筛选 VSI 或 ETS。文件夹中同时有 VSI 和其他图片时，可选择只导入 VSI 及配套数据。Windows 改进了对中文路径的支持。
+- Mac preview for Apple Silicon, macOS 26+. Mac 测试版仅适用于 Apple Silicon，需 macOS 26 或更高版本。
+
+- Open Olympus VSI with companion ETS files and selected standalone ETS layouts. Combine compatible fields of different sizes, calibrate each field and apply shared channel display limits.
+- 支持 Olympus VSI 与配套 ETS 及部分独立 ETS。可同时导入不同尺寸的兼容视野，逐行校准标尺。16 位 Olympus 图像默认开启自动对比度。
+- [English guide](docs/Guide_EN.md#olympus-vsi-and-ets) · [中文指南](docs/Guide.md#olympus-vsi-与-ets)
+
 ## 1.7 · Windows x64
 
 - Switch between English and Simplified Chinese without closing the figure. FluoPanel remembers the language for the next session.
