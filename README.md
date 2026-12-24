@@ -25,6 +25,8 @@
   <a href="https://github.com/Boh04/FluoPanel/issues">Issues</a>
 </p>
 
+[Features](#key-features) · [Example figure](#example-figure) · [Interface](#interface)
+
 **New in 1.8 · [Open Olympus VSI slides](docs/Guide_EN.md#olympus-vsi-and-ets)** with their companion ETS folders. Arrange compatible fields of different sizes together and calibrate each field separately.
 
 ![Moving the yellow box on the merge updates all four close-ups](assets/roi-sync.gif)
