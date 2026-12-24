@@ -26,6 +26,8 @@
 </p>
 
 [Features](#key-features) · [Example figure](#example-figure) · [Interface](#interface)
+> [!IMPORTANT]
+> **转载与发布：** 欢迎分享本仓库链接。未经作者授权，请勿将 FluoPanel 软件、安装包或相关介绍搬运、转载或发布至社交平台及其他网站。如需转载或发布，请先联系小红书 **@Boh1004**。感谢理解与支持。<br><br> **Reposting and publication:** You are welcome to share the link to this repository. Please obtain the author's permission before reposting or publishing FluoPanel, its installation packages, or posts introducing the software on social media or other websites. For permission, contact **@Boh1004** on Xiaohongshu.
 
 **New in 1.8 · [Open Olympus VSI slides](docs/Guide_EN.md#olympus-vsi-and-ets)** with their companion ETS folders. Arrange compatible fields of different sizes together and calibrate each field separately.
 
