@@ -11,8 +11,8 @@
 <td align="center">1.8 测试版 · 195 MiB<br>Apple Silicon · macOS 26+</td>
 </tr>
 <tr>
-<td align="center"><a href="https://github.com/Boh04/FluoPanel/releases/tag/v1.8"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FBoh04%2FFluoPanel%2Freleases%2Fassets%2F925701235&amp;query=%24.download_count&amp;label=Windows+downloads&amp;color=166da5&amp;style=flat-square" alt="Windows 下载次数"></a></td>
-<td align="center"><a href="https://github.com/Boh04/FluoPanel/releases/tag/v1.8"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FBoh04%2FFluoPanel%2Freleases%2Fassets%2F925701232&amp;query=%24.download_count&amp;label=Mac+downloads&amp;color=08776b&amp;style=flat-square" alt="Mac 下载次数"></a></td>
+<td align="center"><a href="https://github.com/Boh04/FluoPanel/releases/tag/v1.8"><img src="https://img.shields.io/github/downloads/Boh04/FluoPanel/v1.8/FluoPanel-1.8-Windows-x64.zip?label=Windows+downloads&amp;color=166da5&amp;style=flat-square" alt="Windows 下载次数"></a></td>
+<td align="center"><a href="https://github.com/Boh04/FluoPanel/releases/tag/v1.8"><img src="https://img.shields.io/github/downloads/Boh04/FluoPanel/v1.8/FluoPanel-1.8-macOS-arm64.zip?label=Mac+downloads&amp;color=08776b&amp;style=flat-square" alt="Mac 下载次数"></a></td>
 </tr>
 </table>
 
