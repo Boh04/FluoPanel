@@ -87,9 +87,22 @@
 
 ## 引用示例
 
-可在论文方法部分注明实际使用的版本，例如
+Tianhao Wang. *FluoPanel*（1.8 版）[计算机软件]。[GitHub](https://github.com/Boh04/FluoPanel)
 
-> 使用 FluoPanel 1.8（Boh，https://github.com/Boh04/FluoPanel ）完成荧光图像的通道合并与组图排版。
+论文方法部分可参考以下写法，请注明实际使用的版本。
+
+> 使用 FluoPanel 1.8（Tianhao Wang，https://github.com/Boh04/FluoPanel ）完成荧光图像的通道合并与组图排版。
+
+## 致谢
+
+感谢 [Qt for Python](https://www.qt.io/qt-for-python)、[NumPy](https://numpy.org/) 和 [imagecodecs](https://github.com/cgohlke/imagecodecs) 的开发者与贡献者。FluoPanel 借助这些项目构建桌面界面、处理像素数组并解码图像。感谢为显微镜文件导入和通道显示提供反馈的测试者。
+
+## 署名
+
+**Boh** · 创建与维护  
+**ChatGPT (OpenAI)** · AI 辅助开发
+
+配套定量分析工具 [FluoQuant](https://github.com/Boh04/FluoQuant)
 
 ## 许可与反馈
 
