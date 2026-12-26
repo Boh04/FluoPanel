@@ -91,9 +91,22 @@ Illustrator integration requires a separate Illustrator installation. **Use orig
 
 ## Suggested citation
 
-In your Methods section, give the version you used. For example,
+Tianhao Wang. *FluoPanel* (Version 1.8) [Computer software]. [GitHub](https://github.com/Boh04/FluoPanel)
 
-> We used FluoPanel 1.8 (Boh, https://github.com/Boh04/FluoPanel) to merge fluorescence channels and arrange figure panels.
+In your Methods section, report the version you used. For example,
+
+> We used FluoPanel 1.8 (Tianhao Wang, https://github.com/Boh04/FluoPanel) to merge fluorescence channels and arrange figure panels.
+
+## Acknowledgements
+
+We thank the developers and contributors of [Qt for Python](https://www.qt.io/qt-for-python), [NumPy](https://numpy.org/) and [imagecodecs](https://github.com/cgohlke/imagecodecs). Their work supports FluoPanel’s desktop interface, pixel processing and image decoding. We also thank the testers who shared feedback on channel display and microscopy file imports.
+
+## Credits
+
+**Boh** · Creator & Maintainer  
+**ChatGPT (OpenAI)** · AI-assisted Development
+
+Related project · [FluoQuant](https://github.com/Boh04/FluoQuant) for fluorescence quantification.
 
 ## License and feedback
 
