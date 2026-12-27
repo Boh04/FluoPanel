@@ -2,18 +2,17 @@
 
 ## Supported Versions
 
-Security updates are prioritized for the latest stable
-release of FluoPanel.
+The latest stable Windows release receives priority for security fixes. Reports about older versions are welcome. Please indicate whether the issue also occurs in the latest version. Historical downloads remain available for reproducibility.
 
-| Version | Platform | Supported |
-| ------- | -------- | --------- |
-| 1.9     | Windows x64 | ✅ Yes |
-| 1.8     | Windows x64 | ✅ Yes |
-| 1.7     | Windows x64 | ✅ Yes |
-| 1.6     | Windows x64 | ✅ Yes |
-| < 1.6   | Windows x64 | ❌ No |
+| Version | Platform | Status |
+| --- | --- | --- |
+| [1.9](https://github.com/Boh04/FluoPanel/releases/tag/v1.9) | Windows x64 | Current stable release |
+| [1.9](https://github.com/Boh04/FluoPanel/releases/tag/v1.9) | macOS Apple Silicon | Preview |
+| [1.8](https://github.com/Boh04/FluoPanel/releases/tag/v1.8) | Windows x64 and macOS preview | Historical release |
+| [1.7](https://github.com/Boh04/FluoPanel/releases/tag/v1.7) and [1.6](https://github.com/Boh04/FluoPanel/releases/tag/v1.6) | Windows x64 | Historical releases |
+| Earlier than 1.6 | Windows x64 | Unsupported |
 
-The 1.9 macOS build is a preview. Please include the macOS version and chip model when reporting a preview issue.
+For macOS reports, include the macOS version and chip model.
 
 ## Reporting a Vulnerability
 
