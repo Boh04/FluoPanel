@@ -3,16 +3,16 @@
 <p align="center">Arrange fluorescence channels, matched close-ups and scale bars in one figure you can edit in PowerPoint.</p>
 <table align="center">
 <tr>
-<th align="center"><a href="https://github.com/Boh04/FluoPanel/releases/download/v1.8/FluoPanel-1.8-Windows-x64.zip">Download for Windows</a></th>
-<th align="center"><a href="https://github.com/Boh04/FluoPanel/releases/download/v1.8/FluoPanel-1.8-macOS-arm64.zip">Download for Mac</a></th>
+<th align="center"><a href="https://github.com/Boh04/FluoPanel/releases/download/v1.9/FluoPanel-1.9-Windows-x64.zip">Download for Windows</a></th>
+<th align="center"><a href="https://github.com/Boh04/FluoPanel/releases/download/v1.9/FluoPanel-1.9-macOS-arm64.zip">Download for Mac</a></th>
 </tr>
 <tr>
-<td align="center">1.8 Portable · 178 MiB<br>Windows x64</td>
-<td align="center">1.8 Preview · 195 MiB<br>Apple Silicon · macOS 26+</td>
+<td align="center">1.9 Portable · 180 MiB<br>Windows x64</td>
+<td align="center">1.9 Preview · 204 MiB<br>Apple Silicon · macOS 26+</td>
 </tr>
 <tr>
-<td align="center"><a href="https://github.com/Boh04/FluoPanel/releases/tag/v1.8"><img src="https://img.shields.io/github/downloads/Boh04/FluoPanel/v1.8/FluoPanel-1.8-Windows-x64.zip?label=Windows+downloads&amp;color=166da5&amp;style=flat-square" alt="Windows downloads"></a></td>
-<td align="center"><a href="https://github.com/Boh04/FluoPanel/releases/tag/v1.8"><img src="https://img.shields.io/github/downloads/Boh04/FluoPanel/v1.8/FluoPanel-1.8-macOS-arm64.zip?label=Mac+downloads&amp;color=08776b&amp;style=flat-square" alt="Mac downloads"></a></td>
+<td align="center"><a href="https://github.com/Boh04/FluoPanel/releases/tag/v1.9"><img src="https://img.shields.io/github/downloads/Boh04/FluoPanel/v1.9/FluoPanel-1.9-Windows-x64.zip?label=Windows+downloads&amp;color=166da5&amp;style=flat-square" alt="Windows downloads"></a></td>
+<td align="center"><a href="https://github.com/Boh04/FluoPanel/releases/tag/v1.9"><img src="https://img.shields.io/github/downloads/Boh04/FluoPanel/v1.9/FluoPanel-1.9-macOS-arm64.zip?label=Mac+downloads&amp;color=08776b&amp;style=flat-square" alt="Mac downloads"></a></td>
 </tr>
 </table>
 
@@ -20,7 +20,7 @@
   <a href="README_ZH.md">简体中文</a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="docs/Guide_EN.md">User guide</a> ·
-  <a href="https://github.com/Boh04/FluoPanel/releases/tag/v1.8">Release &amp; checksum</a> ·
+  <a href="https://github.com/Boh04/FluoPanel/releases/tag/v1.9">Release &amp; checksum</a> ·
   <a href="CHANGELOG.md">Changelog</a> ·
   <a href="https://github.com/Boh04/FluoPanel/issues">Issues</a>
 </p>
@@ -29,7 +29,7 @@
 > [!IMPORTANT]
 > **转载与发布：** 欢迎分享本仓库链接。未经作者授权，请勿将 FluoPanel 软件、安装包或相关介绍搬运、转载或发布至社交平台及其他网站。如需转载或发布，请先联系小红书 **@Boh1004**。感谢理解与支持。<br><br> **Reposting and publication:** You are welcome to share the link to this repository. Please obtain the author's permission before reposting or publishing FluoPanel, its installation packages, or posts introducing the software on social media or other websites. For permission, contact **@Boh1004** on Xiaohongshu.
 
-**New in 1.8 · [Open Olympus VSI slides](docs/Guide_EN.md#olympus-vsi-and-ets)** with their companion ETS folders. Arrange compatible fields of different sizes together and calibrate each field separately.
+**[New in 1.9](https://github.com/Boh04/FluoPanel/releases/tag/v1.9)** · Choose a Z slice or a max/mean projection for each field. Use ↑/↓ to switch fields and ←/→ to change the current slice. Select multiple fields with Ctrl (⌘ on Mac) or Shift and remove them in one undoable step. Export at native pixel dimensions or layout DPI.
 
 ![Moving the yellow box on the merge updates all four close-ups](assets/roi-sync.gif)
 
@@ -37,7 +37,7 @@ Move the box on the merged image to compare the same region across channels at 4
 
 ## Key features
 
-- **Open Olympus VSI slides.** Select compatible fields of different sizes. Each keeps its own scale calibration. For 16-bit images, auto contrast applies one display range per channel across the selected fields.
+- **Open Olympus VSI slides.** Select compatible fields of different sizes. Each keeps its own scale calibration. New images use the full intensity range by default. Auto Contrast shares display limits across fields for each channel and bit depth.
 - **Arrange multiple fields.** Group files by channel suffix or select fields and a time point from a Leica LIF file. Display each channel in grayscale, original color or pseudocolor.
 - **Match close-ups across channels.** Draw a region of interest (ROI) once on the merge. FluoPanel shows the same area in every channel, with separate scale bars for overviews and close-ups.
 - **Edit in PowerPoint.** Export a PPTX with separate labels, images, boxes and scale bars. Revise a label or move a scale bar without exporting the figure again.
@@ -64,12 +64,12 @@ Switch between English and Simplified Chinese in the **FluoPanel** menu without 
 
 **Windows x64 portable**
 
-1. [Download the portable Windows ZIP](https://github.com/Boh04/FluoPanel/releases/download/v1.8/FluoPanel-1.8-Windows-x64.zip). This build is unsigned. [Verify the SHA-256 checksum](docs/Guide_EN.md#verify-the-download). GitHub’s **Source code** archives contain only repository documentation and images.
+1. [Download the portable Windows ZIP](https://github.com/Boh04/FluoPanel/releases/download/v1.9/FluoPanel-1.9-Windows-x64.zip). The executable has no Authenticode signature. [Verify the SHA-256 checksum](docs/Guide_EN.md#verify-the-download). GitHub’s **Source code** archives contain only repository documentation and images.
 2. Extract the entire ZIP. Open the `FluoPanel` folder and run `FluoPanel.exe`. Keep all accompanying files in place.
 
 **Mac preview**
 
-1. [Download the Mac ZIP](https://github.com/Boh04/FluoPanel/releases/download/v1.8/FluoPanel-1.8-macOS-arm64.zip) and [verify its SHA-256 checksum](docs/Guide_EN.md#mac-preview). Requires Apple Silicon and macOS 26 or later.
+1. [Download the Mac ZIP](https://github.com/Boh04/FluoPanel/releases/download/v1.9/FluoPanel-1.9-macOS-arm64.zip) and [verify its SHA-256 checksum](docs/Guide_EN.md#mac-preview). Requires Apple Silicon and macOS 26 or later.
 2. Extract the ZIP, move `FluoPanel.app` to Applications and open it. This preview is unsigned, unnotarized and untested on Mac hardware. macOS may block launch.
 
 **Your first export**
@@ -82,24 +82,54 @@ Click **Try Demo**, then **Export**. Choose PNG to preview the figure or PPTX to
 | --- | --- | --- |
 | Import images | TIFF, PNG, JPEG, Leica LIF | Register single-channel images before import |
 | Olympus slides | VSI with ETS, selected standalone ETS layouts | Keep companion folders intact. Verify calibration and channel labels |
-| Experimental import | CZI, ND2 | Single scenes only |
+| Experimental import | CZI, ND2, Olympus OIR | OIR currently requires a single frame with one uncompressed 16-bit block per channel |
 | Save a draft | `.merge` | Keep the original image paths |
 | Export raster images | PNG, TIFF | 8 bits per component |
-| Other exports | SVG, PDF, PPTX | Version 1.8 supports SVG export only |
+| Other exports | SVG, PDF, PPTX | SVG is export-only |
 
 Illustrator integration requires a separate Illustrator installation. **Use original data for quantification.** Check channel order, pixel size and scale bars before export. Check drafts and supporting files for private paths before sharing.
 
 ## Suggested citation
 
-Tianhao Wang. *FluoPanel* (Version 1.8) [Computer software]. [GitHub](https://github.com/Boh04/FluoPanel)
+Tianhao Wang. *FluoPanel* (Version 1.9) [Computer software]. [GitHub](https://github.com/Boh04/FluoPanel)
 
 In your Methods section, report the version you used. For example,
 
-> We used FluoPanel 1.8 (Tianhao Wang, https://github.com/Boh04/FluoPanel) to merge fluorescence channels and arrange figure panels.
+> We used FluoPanel 1.9 (Tianhao Wang, https://github.com/Boh04/FluoPanel) to merge fluorescence channels and arrange figure panels.
 
-## Acknowledgements
+## Acknowledgements | 致谢
 
-We thank the developers and contributors of [Qt for Python](https://www.qt.io/qt-for-python), [NumPy](https://numpy.org/) and [imagecodecs](https://github.com/cgohlke/imagecodecs). Their work supports FluoPanel’s desktop interface, pixel processing and image decoding. We also thank the testers who shared feedback on channel display and microscopy file imports.
+**English**
+
+We would like to express our sincere gratitude to everyone who has contributed to the development of FluoPanel through bug reports, software testing, feedback, and suggestions for improvement.
+
+Special thanks to:
+
+- **Shuai Chen** — Shenzhen Institute of Advanced Technology, Chinese Academy of Sciences
+- **Hao Huang** — Huazhong University of Science and Technology
+- **Bingdi Wei** — Guangzhou Medical University
+- **Lodmyc** — The First Hospital of Jilin University
+- **Zhi Qu** — Huazhong University of Science and Technology
+
+We also sincerely appreciate all users and contributors who have helped identify issues, improve usability, and shape the development of FluoPanel. Your feedback and suggestions are invaluable to the continued improvement of this project.
+
+**中文**
+
+感谢所有在 FluoPanel 开发过程中提供 Bug 反馈、参与软件测试、提出改进意见及功能建议的朋友。
+
+特别感谢：
+
+- **陈帅** — 中国科学院深圳先进技术研究院
+- **黄昊** — 华中科技大学
+- **卫冰迪** — 广州医科大学
+- **Lodmyc** — 吉林大学第一医院
+- **曲智** — 华中科技大学
+
+同时，感谢所有帮助发现软件问题、优化用户体验并推动 FluoPanel 持续改进的使用者与贡献者。每一份反馈与建议，都是本项目不断完善的重要动力。
+
+### Open-source software
+
+We thank the developers and contributors of [Qt for Python](https://www.qt.io/qt-for-python), [NumPy](https://numpy.org/) and [imagecodecs](https://github.com/cgohlke/imagecodecs). Their work supports FluoPanel’s desktop interface, pixel processing and image decoding.
 
 ## Credits
 
