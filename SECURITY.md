@@ -7,10 +7,13 @@ release of FluoPanel.
 
 | Version | Platform | Supported |
 | ------- | -------- | --------- |
+| 1.9     | Windows x64 | ✅ Yes |
 | 1.8     | Windows x64 | ✅ Yes |
 | 1.7     | Windows x64 | ✅ Yes |
 | 1.6     | Windows x64 | ✅ Yes |
 | < 1.6   | Windows x64 | ❌ No |
+
+The 1.9 macOS build is a preview. Please include the macOS version and chip model when reporting a preview issue.
 
 ## Reporting a Vulnerability
 
@@ -37,7 +40,7 @@ information, or unpublished experimental images.
 Please download FluoPanel exclusively from the
 [official GitHub Releases](https://github.com/Boh04/FluoPanel/releases).
 
-SHA-256 checksums are provided for release verification.
+Compare the ZIP with its entry in SHA256SUMS.txt. The Windows updater verifies the separate .zip.sig before installation. This signature covers the ZIP. The Windows executable has no Authenticode signature. The Mac preview is unsigned and unnotarized.
 
 ## General Feedback
 

@@ -1,3 +1,3 @@
 # FluoPanel
 
-The [English homepage](README.md) is now the default. See the [quick guide](docs/Guide_EN.md) or [简体中文](README_ZH.md).
+[English homepage](README.md) · [FluoPanel 1.9 downloads](https://github.com/Boh04/FluoPanel/releases/tag/v1.9) · [Quick guide](docs/Guide_EN.md) · [Acknowledgements](README.md#acknowledgements) · [简体中文](README_ZH.md)

@@ -38,7 +38,7 @@ Move the box on the merged image to compare the same region across channels at 4
 ## Key features
 
 - **Open Olympus VSI slides.** Select compatible fields of different sizes. Each keeps its own scale calibration. New images use the full intensity range by default. Auto Contrast shares display limits across fields for each channel and bit depth.
-- **Arrange multiple fields.** Group files by channel suffix or select fields and a time point from a Leica LIF file. Display each channel in grayscale, original color or pseudocolor.
+- **Arrange multiple fields.** Group files by channel suffix or select fields and one or all time points from a Leica LIF file. Display each channel in grayscale, original color or pseudocolor.
 - **Match close-ups across channels.** Draw a region of interest (ROI) once on the merge. FluoPanel shows the same area in every channel, with separate scale bars for overviews and close-ups.
 - **Edit in PowerPoint.** Export a PPTX with separate labels, images, boxes and scale bars. Revise a label or move a scale bar without exporting the figure again.
 

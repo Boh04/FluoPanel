@@ -2,6 +2,22 @@
 
 [English](README.md) · [中文主页](README_ZH.md)
 
+## [1.9](https://github.com/Boh04/FluoPanel/releases/tag/v1.9) · Windows x64 + macOS preview
+
+### 中文
+
+- 每个视野可独立选 Z 层或使用最大强度、平均强度投影。兼容视野可保留不同的尺寸、标定、位深和层数。
+- 在视野列表用方向键切换视野和层号。支持多选、批量移除、关闭移除提醒，以及撤销和重做 ROI 等编辑。
+- 新图默认按位深全范围显示。自动对比度按通道和位深分组。ND2 优先使用文件内的通道颜色，LIF 可一次导入全部时间点。新增有限的 OIR 支持。
+- 导出可选择保留原像素或按排版 DPI 输出。新增图块进度、异常退出后的草稿恢复、源文件变化提示和手动检查更新。
+
+### English
+
+- Choose a Z plane, maximum projection or mean projection for each field. Compatible fields can differ in dimensions, calibration, bit depth and Z count.
+- Navigate fields and planes with arrow keys. Remove multiple fields together, turn off removal prompts, and undo or redo edits including ROI changes.
+- New imports default to the full intensity range. Auto contrast groups fields by channel and bit depth. ND2 uses stored channel colors when available. LIF can load all time points. Limited OIR import is available.
+- Preserve source pixels or export at layout DPI. Track tile progress, recover drafts after interruptions, check for changed sources and manually check for updates.
+
 ## 1.8 · Windows x64 + macOS preview
 
 - Filter by VSI or ETS in the file picker. When a folder also contains other images, you can import just the VSI slides and their companion data. Windows now handles more paths containing Chinese characters.
