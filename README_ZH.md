@@ -11,8 +11,8 @@
 <td align="center">1.9 测试版 · 204 MiB<br>Apple Silicon · macOS 26+</td>
 </tr>
 <tr>
-<td align="center"><a href="https://github.com/Boh04/FluoPanel/releases/tag/v1.9"><img src="https://img.shields.io/github/downloads/Boh04/FluoPanel/v1.9/FluoPanel-1.9-Windows-x64.zip?label=Windows+downloads&amp;color=166da5&amp;style=flat-square" alt="Windows 下载次数"></a></td>
-<td align="center"><a href="https://github.com/Boh04/FluoPanel/releases/tag/v1.9"><img src="https://img.shields.io/github/downloads/Boh04/FluoPanel/v1.9/FluoPanel-1.9-macOS-arm64.zip?label=Mac+downloads&amp;color=08776b&amp;style=flat-square" alt="Mac 下载次数"></a></td>
+<td align="center"><a href="https://github.com/Boh04/FluoPanel/releases/tag/v1.9"><img src="https://img.shields.io/github/downloads/Boh04/FluoPanel/v1.9/FluoPanel-1.9-Windows-x64.zip?label=Windows+%E4%B8%8B%E8%BD%BD&amp;color=166da5&amp;style=flat-square&amp;displayAssetName=false" alt="Windows 下载次数"></a></td>
+<td align="center"><a href="https://github.com/Boh04/FluoPanel/releases/tag/v1.9"><img src="https://img.shields.io/github/downloads/Boh04/FluoPanel/v1.9/FluoPanel-1.9-macOS-arm64.zip?label=Mac+%E4%B8%8B%E8%BD%BD&amp;color=08776b&amp;style=flat-square&amp;displayAssetName=false" alt="Mac 下载次数"></a></td>
 </tr>
 </table>
 
@@ -24,6 +24,8 @@
   <a href="CHANGELOG.md">版本记录</a> ·
   <a href="https://github.com/Boh04/FluoPanel/issues">问题反馈</a>
 </p>
+
+> **转载与发布：** 欢迎分享本仓库链接。未经作者授权，请勿将 FluoPanel 软件、安装包或相关介绍搬运、转载或发布至社交平台及其他网站。如需转载或发布，请先联系小红书 **@Boh1004**。感谢理解与支持。
 
 **[1.9 更新](https://github.com/Boh04/FluoPanel/releases/tag/v1.9)**　每个视野可独立选层或使用最大强度、平均强度投影。在视野列表用 ↑↓ 切换视野，←→ 调整当前行 Z 层。按 Ctrl（Mac 用 ⌘）或 Shift 多选后可批量移除、一次撤销。导出时可保留原像素或使用排版 DPI。
 

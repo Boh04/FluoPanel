@@ -11,8 +11,8 @@
 <td align="center">1.9 Preview · 204 MiB<br>Apple Silicon · macOS 26+</td>
 </tr>
 <tr>
-<td align="center"><a href="https://github.com/Boh04/FluoPanel/releases/tag/v1.9"><img src="https://img.shields.io/github/downloads/Boh04/FluoPanel/v1.9/FluoPanel-1.9-Windows-x64.zip?label=Windows+downloads&amp;color=166da5&amp;style=flat-square" alt="Windows downloads"></a></td>
-<td align="center"><a href="https://github.com/Boh04/FluoPanel/releases/tag/v1.9"><img src="https://img.shields.io/github/downloads/Boh04/FluoPanel/v1.9/FluoPanel-1.9-macOS-arm64.zip?label=Mac+downloads&amp;color=08776b&amp;style=flat-square" alt="Mac downloads"></a></td>
+<td align="center"><a href="https://github.com/Boh04/FluoPanel/releases/tag/v1.9"><img src="https://img.shields.io/github/downloads/Boh04/FluoPanel/v1.9/FluoPanel-1.9-Windows-x64.zip?label=Windows+downloads&amp;color=166da5&amp;style=flat-square&amp;displayAssetName=false" alt="Windows downloads"></a></td>
+<td align="center"><a href="https://github.com/Boh04/FluoPanel/releases/tag/v1.9"><img src="https://img.shields.io/github/downloads/Boh04/FluoPanel/v1.9/FluoPanel-1.9-macOS-arm64.zip?label=Mac+downloads&amp;color=08776b&amp;style=flat-square&amp;displayAssetName=false" alt="Mac downloads"></a></td>
 </tr>
 </table>
 
@@ -27,7 +27,7 @@
 
 [Features](#key-features) · [Example figure](#example-figure) · [Interface](#interface)
 > [!IMPORTANT]
-> **转载与发布：** 欢迎分享本仓库链接。未经作者授权，请勿将 FluoPanel 软件、安装包或相关介绍搬运、转载或发布至社交平台及其他网站。如需转载或发布，请先联系小红书 **@Boh1004**。感谢理解与支持。<br><br> **Reposting and publication:** You are welcome to share the link to this repository. Please obtain the author's permission before reposting or publishing FluoPanel, its installation packages, or posts introducing the software on social media or other websites. For permission, contact **@Boh1004** on Xiaohongshu.
+> **Reposting and publication:** You are welcome to share the link to this repository. Please obtain the author's permission before reposting or publishing FluoPanel, its installation packages, or posts introducing the software on social media or other websites. For permission, contact **@Boh1004** on Xiaohongshu.
 
 **[New in 1.9](https://github.com/Boh04/FluoPanel/releases/tag/v1.9)** · Choose a Z slice or a max/mean projection for each field. Use ↑/↓ to switch fields and ←/→ to change the current slice. Select multiple fields with Ctrl (⌘ on Mac) or Shift and remove them in one undoable step. Export at native pixel dimensions or layout DPI.
 
