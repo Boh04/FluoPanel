@@ -108,6 +108,7 @@ Special thanks to:
 - **Bingdi Wei** — Guangzhou Medical University
 - **Lodmyc** — The First Hospital of Jilin University
 - **Zhi Qu** — Huazhong University of Science and Technology
+- **Yangyang Yan** — Nanjing Agricultural University
 
 We also sincerely appreciate all users and contributors who have helped identify issues, improve usability, and shape the development of FluoPanel. Your feedback and suggestions are invaluable to the continued improvement of this project.
 
