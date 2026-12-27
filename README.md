@@ -97,9 +97,7 @@ In your Methods section, report the version you used. For example,
 
 > We used FluoPanel 1.9 (Tianhao Wang, https://github.com/Boh04/FluoPanel) to merge fluorescence channels and arrange figure panels.
 
-## Acknowledgements | 致谢
-
-**English**
+## Acknowledgements
 
 We would like to express our sincere gratitude to everyone who has contributed to the development of FluoPanel through bug reports, software testing, feedback, and suggestions for improvement.
 
@@ -112,20 +110,6 @@ Special thanks to:
 - **Zhi Qu** — Huazhong University of Science and Technology
 
 We also sincerely appreciate all users and contributors who have helped identify issues, improve usability, and shape the development of FluoPanel. Your feedback and suggestions are invaluable to the continued improvement of this project.
-
-**中文**
-
-感谢所有在 FluoPanel 开发过程中提供 Bug 反馈、参与软件测试、提出改进意见及功能建议的朋友。
-
-特别感谢：
-
-- **陈帅** — 中国科学院深圳先进技术研究院
-- **黄昊** — 华中科技大学
-- **卫冰迪** — 广州医科大学
-- **Lodmyc** — 吉林大学第一医院
-- **曲智** — 华中科技大学
-
-同时，感谢所有帮助发现软件问题、优化用户体验并推动 FluoPanel 持续改进的使用者与贡献者。每一份反馈与建议，都是本项目不断完善的重要动力。
 
 ### Open-source software
 

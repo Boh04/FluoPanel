@@ -93,23 +93,7 @@ Tianhao Wang. *FluoPanel*（1.9 版）[计算机软件]。[GitHub](https://githu
 
 > 使用 FluoPanel 1.9（Tianhao Wang，https://github.com/Boh04/FluoPanel ）完成荧光图像的通道合并与组图排版。
 
-## Acknowledgements | 致谢
-
-**English**
-
-We would like to express our sincere gratitude to everyone who has contributed to the development of FluoPanel through bug reports, software testing, feedback, and suggestions for improvement.
-
-Special thanks to:
-
-- **Shuai Chen** — Shenzhen Institute of Advanced Technology, Chinese Academy of Sciences
-- **Hao Huang** — Huazhong University of Science and Technology
-- **Bingdi Wei** — Guangzhou Medical University
-- **Lodmyc** — The First Hospital of Jilin University
-- **Zhi Qu** — Huazhong University of Science and Technology
-
-We also sincerely appreciate all users and contributors who have helped identify issues, improve usability, and shape the development of FluoPanel. Your feedback and suggestions are invaluable to the continued improvement of this project.
-
-**中文**
+## 致谢
 
 感谢所有在 FluoPanel 开发过程中提供 Bug 反馈、参与软件测试、提出改进意见及功能建议的朋友。
 
