@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use FluoPanel in your research, please cite it using the metadata below."
+title: "FluoPanel"
+authors:
+  - family-names: Wang
+    given-names: Tianhao
+    affiliation: "Independent developer"
+version: "1.9"
+date-released: "2026-12-27"
+type: software
+repository-code: "https://github.com/Boh04/FluoPanel"
+url: "https://github.com/Boh04/FluoPanel"
+license: "LicenseRef-FluoPanel-Free-Use"
+abstract: "A desktop application for arranging fluorescence microscopy images, synchronized regions of interest, scale bars, and editable figure panels."
+keywords:
+  - fluorescence microscopy
+  - scientific imaging
+  - figure preparation
+  - image processing
+  - neuroscience
