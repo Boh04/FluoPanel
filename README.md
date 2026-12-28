@@ -25,7 +25,10 @@
   <a href="https://github.com/Boh04/FluoPanel/issues">Issues</a>
 </p>
 
-[Features](#key-features) · [Example figure](#example-figure) · [Interface](#interface)
+[Features](#key-features) · [Example figure](#example-figure) · [Interface](#interface) · [File formats](#file-formats) · [Citation](#suggested-citation)
+
+**New to FluoPanel?** Click **Try Demo** and drag the yellow box on the merge to see each close-up follow it. Then [export a PPTX](#your-first-export) and move a scale bar in PowerPoint.
+
 > [!IMPORTANT]
 > **Reposting and publication:** You are welcome to share the link to this repository. Please obtain the author's permission before reposting or publishing FluoPanel, its installation packages, or posts introducing the software on social media or other websites. For permission, contact **@Boh1004** on Xiaohongshu.
 
@@ -72,9 +75,9 @@ Switch between English and Simplified Chinese in the **FluoPanel** menu without 
 1. [Download the Mac ZIP](https://github.com/Boh04/FluoPanel/releases/download/v1.9/FluoPanel-1.9-macOS-arm64.zip) and [verify its SHA-256 checksum](docs/Guide_EN.md#mac-preview). Requires Apple Silicon and macOS 26 or later.
 2. Extract the ZIP, move `FluoPanel.app` to Applications and open it. This preview is unsigned, unnotarized and untested on Mac hardware. macOS may block launch.
 
-**Your first export**
+### Your first export
 
-Click **Try Demo**, then **Export**. Choose PNG to preview the figure or PPTX to try moving a scale bar in PowerPoint.
+Click **Export** and choose a folder. Select PNG for a flat preview or PPTX to edit labels, images, boxes and scale bars separately. When using your own images, check channel order and pixel size first. FluoPanel omits scale bars if spatial calibration is missing.
 
 ## File formats
 
@@ -82,8 +85,8 @@ Click **Try Demo**, then **Export**. Choose PNG to preview the figure or PPTX to
 | --- | --- | --- |
 | Import images | TIFF, PNG, JPEG, Leica LIF | Register single-channel images before import |
 | Olympus slides | VSI with ETS, selected standalone ETS layouts | Keep companion folders intact. Verify calibration and channel labels |
-| Experimental import | CZI, ND2, Olympus OIR | OIR currently requires a single frame with one uncompressed 16-bit block per channel |
-| Save a draft | `.merge` | Keep the original image paths |
+| Experimental import | CZI, ND2, Olympus OIR | For OIR, v1.9 requires a single frame with one uncompressed 16-bit block per channel. [Olympus format notes](docs/Guide_EN.md#olympus-vsi-and-ets) |
+| Save a draft | `.merge` | Keep the original images unchanged at their original paths |
 | Export raster images | PNG, TIFF | 8 bits per component |
 | Other exports | SVG, PDF, PPTX | SVG is export-only |
 
