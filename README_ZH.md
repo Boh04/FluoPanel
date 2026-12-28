@@ -25,6 +25,11 @@
   <a href="https://github.com/Boh04/FluoPanel/issues">问题反馈</a>
 </p>
 
+[主要功能](#主要功能) · [组图示例](#组图示例) · [软件界面](#软件界面) · [文件格式](#文件格式) · [引用示例](#引用示例)
+
+**第一次使用？** 启动后点击 **试用示例**，拖动合并图上的黄框，观察各通道的放大图如何同步变化。再[导出 PPTX](#首次导出)，在 PowerPoint 中移动标尺。
+
+> [!IMPORTANT]
 > **转载与发布：** 欢迎分享本仓库链接。未经作者授权，请勿将 FluoPanel 软件、安装包或相关介绍搬运、转载或发布至社交平台及其他网站。如需转载或发布，请先联系小红书 **@Boh1004**。感谢理解与支持。
 
 **[1.9 更新](https://github.com/Boh04/FluoPanel/releases/tag/v1.9)**　每个视野可独立选层或使用最大强度、平均强度投影。在视野列表用 ↑↓ 切换视野，←→ 调整当前行 Z 层。按 Ctrl（Mac 用 ⌘）或 Shift 多选后可批量移除、一次撤销。导出时可保留原像素或使用排版 DPI。
@@ -70,9 +75,9 @@
 1. [下载 Mac ZIP](https://github.com/Boh04/FluoPanel/releases/download/v1.9/FluoPanel-1.9-macOS-arm64.zip)，按[Mac 校验说明](docs/Guide.md#mac-测试版)核对 SHA-256。仅适用于 Apple Silicon 和 macOS 26 或更高版本。
 2. 解压后将 `FluoPanel.app` 拖入“应用程序”并打开。测试版未经 Apple 开发者签名和公证，系统可能阻止启动。尚未在 Mac 真机验证。
 
-**首次导出**
+### 首次导出
 
-点击 **试用示例**，再点击 **导出**。选择 PNG 查看成图，或选择 PPTX 在 PowerPoint 中试着移动标尺。
+点击 **导出**，选择保存文件夹。需要预览整张组图时选 PNG，需要分别编辑标签、图像、框线和标尺时选 PPTX。使用自己的图像时，先核对通道顺序和像素尺寸。缺少空间标定时，软件不会绘制标尺。
 
 ## 文件格式
 
@@ -80,8 +85,8 @@
 | --- | --- | --- |
 | 导入图像 | TIFF、PNG、JPEG、Leica LIF | 单通道图像请先配准 |
 | Olympus 切片 | VSI 与配套 ETS、部分独立 ETS | 保留配套目录，核对通道名称和像素尺寸 |
-| 试验性导入 | CZI、ND2、Olympus OIR | OIR 限单帧、每通道单块的未压缩 16 位存储图像 |
-| 保存草稿 | `.merge` | 请保留原图路径 |
+| 试验性导入 | CZI、ND2、Olympus OIR | v1.9 仅支持单帧 OIR，每个通道须以单个未压缩的 16 位数据块存储。[查看 Olympus 格式说明](docs/Guide.md#olympus-vsi-与-ets) |
+| 保存草稿 | `.merge` | 请保留原图及其原始路径，避免用同名文件覆盖原图 |
 | 导出位图 | PNG、TIFF | 每个颜色分量为 8 位 |
 | 导出其他格式 | SVG、PDF、PPTX | 1.9 支持导出 SVG，暂不支持导入 SVG |
 
