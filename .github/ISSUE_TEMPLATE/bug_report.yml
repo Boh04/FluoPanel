@@ -1,0 +1,56 @@
+name: Bug report
+description: Report a reproducible problem in FluoPanel
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please use synthetic or anonymized examples. Do not upload unpublished research data or personal information.
+  - type: input
+    id: version
+    attributes:
+      label: FluoPanel version
+      placeholder: "e.g. 1.9"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: "e.g. Windows 11 24H2"
+    validations:
+      required: true
+  - type: input
+    id: format
+    attributes:
+      label: Input file format
+      placeholder: "e.g. TIFF, VSI, LIF"
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the actions that trigger the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or logs
+      description: Remove private paths and confidential research information.
+    validations:
+      required: false
