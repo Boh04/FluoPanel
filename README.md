@@ -84,9 +84,12 @@ Click **Export** and choose a folder. Select PNG for a flat preview or PPTX to e
 
 | Task | Formats | Notes |
 | --- | --- | --- |
-| Import images | TIFF, PNG, JPEG, Leica LIF | Register single-channel images before import |
-| Olympus slides | VSI with ETS, selected standalone ETS layouts | Keep companion folders intact. Verify calibration and channel labels |
-| Experimental import | CZI, ND2, Olympus OIR | For OIR, v1.9 requires a single frame with one uncompressed 16-bit block per channel. [Olympus format notes](docs/Guide_EN.md#olympus-vsi-and-ets) |
+| Microscope import | Leica LIF | Select fields with matching channel counts and one or all time points. Check channel order. |
+| Microscope import | ZEISS CZI | Standard single-scene channels and Z planes. Reconstruct raw SIM phase data first. Split multi-scene files and complex mosaics before import. |
+| Microscope import | Olympus VSI / ETS | Keep the companion ETS folder. Some standalone ETS files can be opened. Verify calibration and channel labels. |
+| Microscope import | Olympus OIR | Single frame with one uncompressed 16-bit block per channel. [Olympus format notes](docs/Guide_EN.md#olympus-vsi-and-ets) |
+| Microscope import | Nikon ND2 | Single scene. For multiple scenes or ambiguous axes, split the data and export lossless TIFFs with calibration records. |
+| Image import | TIFF, PNG, JPEG | Register single-channel images before import. |
 | Save a draft | `.merge` | Keep the original images unchanged at their original paths |
 | Export raster images | PNG, TIFF | 8 bits per component |
 | Other exports | SVG, PDF, PPTX | SVG is export-only |

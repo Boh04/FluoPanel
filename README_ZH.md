@@ -84,9 +84,12 @@
 
 | 用途 | 格式 | 说明 |
 | --- | --- | --- |
-| 导入图像 | TIFF、PNG、JPEG、Leica LIF | 单通道图像请先配准 |
-| Olympus 切片 | VSI 与配套 ETS、部分独立 ETS | 保留配套目录，核对通道名称和像素尺寸 |
-| 试验性导入 | CZI、ND2、Olympus OIR | v1.9 仅支持单帧 OIR，每个通道须以单个未压缩的 16 位数据块存储。[查看 Olympus 格式说明](docs/Guide.md#olympus-vsi-与-ets) |
+| 显微图像导入 | Leica LIF | 可选择通道数相同的多个视野，导入单个或全部时间点。请核对通道顺序。 |
+| 显微图像导入 | ZEISS CZI | 支持常规单场景多通道图像和 Z 层。SIM 原始相位数据请先重建，多场景或复杂拼接文件请先拆分。 |
+| 显微图像导入 | Olympus VSI / ETS | 请保留配套的 ETS 目录。部分独立 ETS 可直接打开，请核对通道名称和像素尺寸。 |
+| 显微图像导入 | Olympus OIR | 仅支持单帧，每个通道须以单个未压缩的 16 位数据块存储。[查看 Olympus 格式说明](docs/Guide.md#olympus-vsi-与-ets) |
+| 显微图像导入 | Nikon ND2 | 支持单场景。多场景或轴信息不明确时，请先拆分并导出无损 TIFF，保留标定记录。 |
+| 通用图像导入 | TIFF、PNG、JPEG | 单通道图像请先配准。 |
 | 保存草稿 | `.merge` | 请保留原图及其原始路径，避免用同名文件覆盖原图 |
 | 导出位图 | PNG、TIFF | 每个颜色分量为 8 位 |
 | 导出其他格式 | SVG、PDF、PPTX | 1.9 支持导出 SVG，暂不支持导入 SVG |
