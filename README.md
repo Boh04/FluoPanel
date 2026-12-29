@@ -74,7 +74,7 @@ Switch between English and Simplified Chinese in the **FluoPanel** menu without 
 **Mac preview**
 
 1. [Download the Mac ZIP](https://github.com/Boh04/FluoPanel/releases/download/v1.9/FluoPanel-1.9-macOS-arm64.zip) and [verify its SHA-256 checksum](docs/Guide_EN.md#mac-preview). Requires Apple Silicon and macOS 26 or later.
-2. Extract the ZIP, move `FluoPanel.app` to Applications and open it. This preview is unsigned, unnotarized and untested on Mac hardware. macOS may block launch.
+2. Extract the ZIP, move `FluoPanel.app` to Applications and open it. This preview is unsigned and not notarized. macOS may block launch.
 
 ### Your first export
 
