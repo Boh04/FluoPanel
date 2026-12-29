@@ -17,6 +17,7 @@
 </table>
 
 <p align="center">
+  <a href="https://boh04.github.io/FluoPanel/">官网</a> ·
   <a href="README.md">English</a> ·
   <a href="#快速上手">快速上手</a> ·
   <a href="docs/Guide.md">使用指南</a> ·
@@ -112,6 +113,7 @@ Tianhao Wang. *FluoPanel*（1.9 版）[计算机软件]。[GitHub](https://githu
 - **Lodmyc** — 吉林大学第一医院
 - **曲智** — 华中科技大学
 - **闫阳阳** — 南京农业大学
+- **寅亮** — 华南理工大学
 
 同时，感谢所有帮助发现软件问题、优化用户体验并推动 FluoPanel 持续改进的使用者与贡献者。每一份反馈与建议，都是本项目不断完善的重要动力。
 

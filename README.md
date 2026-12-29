@@ -17,6 +17,7 @@
 </table>
 
 <p align="center">
+  <a href="https://boh04.github.io/FluoPanel/">Website</a> ·
   <a href="README_ZH.md">简体中文</a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="docs/Guide_EN.md">User guide</a> ·
@@ -112,6 +113,7 @@ Special thanks to:
 - **Lodmyc** — The First Hospital of Jilin University
 - **Zhi Qu** — Huazhong University of Science and Technology
 - **Yangyang Yan** — Nanjing Agricultural University
+- **Yinliang** — South China University of Technology
 
 We also sincerely appreciate all users and contributors who have helped identify issues, improve usability, and shape the development of FluoPanel. Your feedback and suggestions are invaluable to the continued improvement of this project.
 
